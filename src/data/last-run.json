@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-14T02:34:05.527Z",
-  "finished_at": "2026-12-14T02:34:47.719Z",
-  "duration_ms": 42192,
+  "started_at": "2026-12-15T08:48:04.578Z",
+  "finished_at": "2026-12-15T08:50:23.603Z",
+  "duration_ms": 139025,
   "dry_run": false,
   "sources_total": 119,
-  "sources_attempted": 85,
-  "sources_ok": 18,
+  "sources_attempted": 97,
+  "sources_ok": 19,
   "sources_unchanged": [
     "lebanese-fest",
     "dso-family",
@@ -15,21 +15,12 @@
     "dallas-library"
   ],
   "sources_skipped_backoff": [
-    "hpumc",
-    "prestonwood-goc",
     "greek-fest",
-    "heritage-village",
     "galleria",
-    "gaylord-ice",
-    "richardson-santa",
-    "dallas-moms",
+    "university-park",
     "dallas-moms+1",
-    "scout-guide-dallas",
-    "do214",
     "eventbrite-dallas-month",
     "eventbrite-dallas-month+1",
-    "dallas-innovates",
-    "small-business-expo",
     "eventbrite-networking",
     "cotton-bowl",
     "ig-dallasites101",
@@ -44,211 +35,248 @@
     "ig-dallasobserver",
     "ig-dmagazine",
     "ig-culturemapdallas",
-    "masters",
-    "us-open",
-    "la28",
     "rockefeller-tree",
     "mount-vernon"
   ],
   "sources_failed": [
     {
+      "id": "hpumc",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpVffpYFDEH15FZaYs\"}",
+      "consecutive_failures": 8
+    },
+    {
       "id": "first-umc-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVXUinJ75fGsTcV92h\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpWEuRBCNQ7MSUkmyT\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "prestonwood-goc",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dpb5ceGqt1aJ7jU3hW\"}",
+      "consecutive_failures": 5
+    },
+    {
       "id": "prestonwood",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVY7uMZHiQiXLGRi8h\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpbarvJq1U764UWTQw\"}",
       "consecutive_failures": 0
     },
     {
       "id": "klyde-warren",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVhQGATzF9stJmquem\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpgrsYj68FqNayGBbJ\"}",
       "consecutive_failures": 0
     },
     {
       "id": "klyde-warren-signature",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVmEwithCLXsNfScxa\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DphNd81yRspSPpd7Av\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallas-zoo-lights",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVySRNnLp91Rtw3db9\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "fort-worth-zoo",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVyb6ctFbhcPobNfjt\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dpu7pUBohz4nhA2A6p\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallas-zoo",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVynFdvM9pZQLZb1Ug\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpvrFLnyRMy7zewRVu\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "fair-park",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqW4hgM6w9pt3BnYLrg\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "northpark-trains",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqW9oW9Teih4JNiuoQa\"}",
+      "id": "fort-worth-zoo",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dpz3V9D42QNPcGKXpi\"}",
       "consecutive_failures": 0
     },
     {
       "id": "perot",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWA8MRfDRzx2a9kvpm\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dq5yAmi6BBv1YcAqyo\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "fair-park",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqAotP3y5WCBGFL1bP\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "northpark-trains",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqFkYVZFg3wEgUPi9k\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "gaylord-ice",
+      "error": "HTTP 403 fetching https://www.christmasatgaylordtexan.com/ice",
+      "consecutive_failures": 10
+    },
+    {
       "id": "north-pole-express",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWEdxkZxd9xfi8DKLL\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqM2JNohQ7yeXRnqCA\"}",
       "consecutive_failures": 0
     },
     {
       "id": "adolphus-tea",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWHRtgTUVrkdTdeb3V\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqT4Buj3qNSZcSisgz\"}",
       "consecutive_failures": 0
     },
     {
       "id": "visit-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWQu7dFPwvr5jrxkCJ\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqW42Bt1RT1bhj6zg5\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "university-park",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWRruhPtG2oPaf3Uci\"}",
-      "consecutive_failures": 2
+      "id": "richardson-santa",
+      "error": "HTTP 403 fetching https://www.cor.net/departments/parks-recreation/community-events/santa-s-village-at-huffhines-park",
+      "consecutive_failures": 10
     },
     {
       "id": "addison-events",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWZfDD5h962GWN77NP\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqZzQM8M84jjX7LgRe\"}",
       "consecutive_failures": 0
     },
     {
       "id": "frisco-merry",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWaLt61Core6XcfCBy\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqeBvLYWgtvt58t7iu\"}",
       "consecutive_failures": 0
     },
     {
       "id": "old-lake-highlands",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWf3uYidcvjzbmMXBt\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqfqszNiFJkL51Vn9t\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "heritage-village",
+      "error": "fetch failed fetching http://www.dallasheritagevillage.org/candlelight",
+      "consecutive_failures": 10
+    },
+    {
       "id": "ymca-turkey-trot",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWfo4PA64C6QdNTqc6\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dqj3sFLgbfg8T36rdG\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dct",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWkHB9VM1gbENiab9v\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqmG4mgRSJzRoWuEnN\"}",
       "consecutive_failures": 0
     },
     {
       "id": "attpac",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWnqDdv7qd6ax8rxJn\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dqq6zwjao1L2MhKjdW\"}",
       "consecutive_failures": 1
     },
     {
       "id": "dfwchild-calendar",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWsxnajhZpBDKMWHvn\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dfwchild-trunk",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWu61aFSJUztEVctv6\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqqvMrGB5763o8nqQB\"}",
       "consecutive_failures": 0
     },
     {
       "id": "kids-out-about",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWudkZiGyvHiDMWtDv\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqtLi2NViFpYeR9d5J\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "dfwchild-trunk",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dqu2PmcL1DtFhFZgEG\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dallas-moms",
+      "error": "HTTP 403 fetching https://dallasmoms.com/dallas-moms-need-to-know-a-guide-to-the-month-of-december/",
+      "consecutive_failures": 8
+    },
+    {
       "id": "visit-dallas-dia",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWytyatB7RhceiKZ8K\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqxD8RbLmxhzqcp1Fa\"}",
       "consecutive_failures": 0
     },
     {
       "id": "live-love-local",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqWzct4hViRzpjXNQwL\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dallasites101-holiday",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqX4qPcSjFyL1FCL1g7\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dallasites101-hanukkah",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqX4wM5xHM3PaGzN35m\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqxawoYKzKYNXneEVw\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallasites101-blog",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqX4xLNti7dDQjkcTDv\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqzT58SjEF17h5kKTJ\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dallasites101-holiday",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqzfiQkKrkP9hziwJM\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dallasites101-hanukkah",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr1nwDuvHchm2JEfPu\"}",
       "consecutive_failures": 0
     },
     {
       "id": "visit-dallas-month",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqX8EHGSKA7zkzSrf7Z\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr4jnGnT8Ax4u4RUN7\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "scout-guide-dallas",
+      "error": "HTTP 403 fetching https://thescoutguide.com/dallas/editorial/the-best-things-to-do-in-dallas-this-october-2026/",
+      "consecutive_failures": 10
+    },
+    {
       "id": "resident-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXA2Bq48C3zwd6gViH\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr5NEYVN53KwkWJpzu\"}",
       "consecutive_failures": 0
     },
     {
       "id": "culturemap-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXDBBwgzHEkUgEn1Lj\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr9T4JiyMYaUec3MeH\"}",
       "consecutive_failures": 0
+    },
+    {
+      "id": "do214",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrA8V2zNgRA5ty1WFw\"}",
+      "consecutive_failures": 6
     },
     {
       "id": "visit-dallas-winter",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXE7zfiZXvD9Cvmc3X\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dfwchild-annual",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXFe1sBWuxVNhryEC3\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrB3YT16pJ6FJD8Upn\"}",
       "consecutive_failures": 0
     },
     {
       "id": "planomoms-winter",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXJkYyqoKrsXbpqMDu\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrEtim14agFhVPjG7b\"}",
       "consecutive_failures": 1
     },
     {
-      "id": "dfwchild-nye",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXKjLT2QGP3upMPvix\"}",
+      "id": "dfwchild-annual",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrG6eu1v9Rym2BxiK4\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallas-chamber",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXPWnb8qepVcA2gnxF\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrKy4sft8dpgPZDfUD\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "venture-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXQYJaCghUnHJuKWc1\"}",
+      "id": "dfwchild-nye",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrLqARnNnj4YhjvFvc\"}",
       "consecutive_failures": 0
     },
     {
       "id": "mommypoppins-fall",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXUWBc3DRxXHvszXay\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrNdK22gzu47Dd8Xsn\"}",
       "consecutive_failures": 0
     },
     {
+      "id": "venture-dallas",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrQtUzGjLjPAMMjPFa\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "small-business-expo",
+      "error": "HTTP 403 fetching https://www.thesmallbusinessexpo.com/city/dallas/",
+      "consecutive_failures": 10
+    },
+    {
       "id": "cowboys-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXUkZsGiAvH6JSJ658\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrUEQp1nzFixpNC6NH\"}",
       "consecutive_failures": 0
     },
     {
       "id": "stars-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXZtNZ7WEexynJTp5Q\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrWKfjG8EhZLvD4M6u\"}",
       "consecutive_failures": 0
     },
     {
@@ -267,11 +295,6 @@
       "consecutive_failures": 0
     },
     {
-      "id": "dallas-sports-commission",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXbrCqfMSw9yczzdpk\"}",
-      "consecutive_failures": 0
-    },
-    {
       "id": "reddit-fortworth",
       "error": "Reddit token HTTP 401",
       "consecutive_failures": 0
@@ -282,119 +305,139 @@
       "consecutive_failures": 0
     },
     {
+      "id": "dallas-sports-commission",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DranZFeKR4cXcLWVE3\"}",
+      "consecutive_failures": 0
+    },
+    {
       "id": "mavs-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXfTEjFXEALrBozSJm\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Drb4RqoHxtoounfP18\"}",
       "consecutive_failures": 0
     },
     {
       "id": "allevents-dallas-networking",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXmnFX3r8wAo1VmfC6\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrmLoaBFZ2mhLDx7Ve\"}",
       "consecutive_failures": 0
     },
     {
       "id": "ai-collective-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXsJ8UshjcU5FEVkUE\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrpBCynis6nquxc1qM\"}",
       "consecutive_failures": 0
     },
     {
       "id": "bush-center-events",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXxbNutVRJTavtEg35\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrrxPfvJ9mEhW1P85i\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "us-open",
+      "error": "HTTP 403 fetching https://www.usopen.com/2027/tickets.html",
+      "consecutive_failures": 10
+    },
+    {
+      "id": "global-ai-dallas",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrttjNPLYCWqe17aRH\"}",
       "consecutive_failures": 0
     },
     {
       "id": "pga-championship",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqXyZfYoZ4Azvup2vNB\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "global-ai-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqY1RnCdL83NRFbQNcA\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "ryder-cup",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqY6wfpzn2bcziLg9LL\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrxEtryVWXaTnsrRYh\"}",
       "consecutive_failures": 0
     },
     {
       "id": "the-open",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqY8rmC6ezrCjjdxnBV\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "banana-ball",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYC22J7xR9LdJccRuN\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "nps-wh-garden-tours",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYDX4N6EjomxXmiQ2o\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "nps-whho-calendar",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYDezocWQiTmRiebAe\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Ds2MC7CYYk2oXHwWhd\"}",
       "consecutive_failures": 0
     },
     {
       "id": "wimbledon",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYG18CQaCVSxkc4kbG\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Ds8ZkCh1FZmGshH1fV\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "ryder-cup",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsBMvxzERVkMKbFLWs\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "banana-ball",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsDmXmgvXtDMFECpyL\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "nps-whho-calendar",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsG4TJ1HeMgeecwrQw\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "nps-wh-garden-tours",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsGBPuSXfnWhC9KLj3\"}",
       "consecutive_failures": 0
     },
     {
       "id": "nps-national-christmas-tree",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYHnYLU9gwQXXuaCnt\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsLGCyyUAv1vBrmAy2\"}",
       "consecutive_failures": 0
     },
     {
       "id": "whitehouse-visit",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYJYBM3LcyTY3e3EwZ\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsLu9qA2k9XQvW5bK9\"}",
       "consecutive_failures": 0
     },
     {
       "id": "aoc-capitol-tree",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYLgfWsFM5aooj14PS\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "pga-2027-frisco",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYNbzhCj5SMYSmw1vj\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "kentucky-derby",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYPFh6VpQXbhJQAQvz\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "biltmore-candlelight",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYPZoXrvYMKU1DvNLs\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsR4gPM6RcsA4CDwma\"}",
       "consecutive_failures": 0
     },
     {
       "id": "ksc-launch-viewing",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYPgVbcdj7rGUSUz5a\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsVx7g1s6qcr3FgR1A\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "biltmore-candlelight",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsaVDX4ZjcWvigKTyb\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "kentucky-derby",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsapZU8qbUxDgFNjVJ\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "pga-2027-frisco",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsbWyyHExXMhJ6CL9m\"}",
       "consecutive_failures": 0
     },
     {
       "id": "nfl-draft",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYTzwuYDMCwP5fbXF5\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsghmniCn3dWHgdchj\"}",
       "consecutive_failures": 0
     },
     {
       "id": "rose-bowl",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqYWCezgkX7aFSiTair\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DskXiazHnDGrwJqZt6\"}",
       "consecutive_failures": 0
+    },
+    {
+      "id": "masters",
+      "error": "The operation was aborted due to timeout fetching https://www.masters.com/en_US/tournament/tickets.html",
+      "consecutive_failures": 10
+    },
+    {
+      "id": "la28",
+      "error": "The operation was aborted due to timeout fetching https://la28.org/en/faqs/how-can-I-buy-tickets-to-the-la28-olympic-and-paralympic-games.html",
+      "consecutive_failures": 3
     }
   ],
   "feeders_used": {
-    "jsonld": 12,
+    "jsonld": 13,
     "ical": 1,
-    "tribe": 2
+    "tribe": 3
   },
-  "pages_fetched": 31,
-  "extracted": 524,
-  "extracted_structured": 524,
+  "pages_fetched": 35,
+  "extracted": 659,
+  "extracted_structured": 659,
   "extracted_ai": 0,
   "dropped_unsupported_fields": [],
   "rejected_validation": [
@@ -432,6 +475,804 @@
       "errors": [
         "city: required for Dallas-scope events"
       ]
+    },
+    {
+      "title": "Jamie Shriner",
+      "source": "visit-plano",
+      "errors": [
+        "age_min: Too big: expected number to be <=18"
+      ]
+    },
+    {
+      "title": "Rob Haze",
+      "source": "visit-plano",
+      "errors": [
+        "age_min: Too big: expected number to be <=18"
+      ]
+    },
+    {
+      "title": "Leonard Ouzts",
+      "source": "visit-plano",
+      "errors": [
+        "age_min: Too big: expected number to be <=18"
+      ]
+    },
+    {
+      "title": "Paint Your Home 2026",
+      "source": "visit-plano",
+      "errors": [
+        "age_min: Too big: expected number to be <=18"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "NATO DIANA kickoff event",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "Infraday AI Infrastructure 2027",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "1 Million Cups",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "NATO DIANA kickoff event",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
+    },
+    {
+      "title": "Infraday AI Infrastructure 2027",
+      "source": "dallas-innovates",
+      "errors": [
+        "city: required for Dallas-scope events"
+      ]
     }
   ],
   "rejected_relevance": [
@@ -452,363 +1293,6 @@
     {
       "title": "Choosin’ Texas | John Paul II High School Legacy Gala 2027",
       "source": "cathdal",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Phoenix Suns",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Stars vs. New York Rangers",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Milwaukee Bucks",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "FIFTH THIRD GARAGE: Dallas Stars v Calgary Flames",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "FIFTH THIRD GARAGE: Dallas Stars v Chicago Blackhawks",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Stars vs. Calgary Flames",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Miami Heat",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Oklahoma Sooners at SMU Mustangs Mens Basketball at Moody Coliseum",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Milwaukee Bucks",
-      "source": "allevents-dallas-month",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Phoenix Suns",
-      "source": "allevents-dallas-month",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "FIFTH THIRD GARAGE: Dallas Stars v Calgary Flames",
-      "source": "allevents-dallas-month",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Stars vs. New York Rangers",
-      "source": "allevents-dallas-month+1",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "FIFTH THIRD GARAGE: Dallas Stars v Chicago Blackhawks",
-      "source": "allevents-dallas-month+1",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Phoenix Suns",
-      "source": "allevents-dallas-month+1",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
-      "title": "Pastor's Prayer Partners | Women",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
-      "title": "Pastor's Prayer Partners | Women",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
-      "title": "Celebrate Christmas",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
-      "title": "Grapevine Community Group",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
-      "title": "Sunnyvale Community Group",
-      "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
       ]
@@ -895,13 +1379,6 @@
       "source": "first-dallas",
       "reasons": [
         "no community-event signal"
-      ]
-    },
-    {
-      "title": "Women's Bible Study",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
       ]
     },
     {
@@ -1087,6 +1564,13 @@
       ]
     },
     {
+      "title": "AWANA",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
       "title": "Men's Bible Study",
       "source": "first-dallas",
       "reasons": [
@@ -1122,7 +1606,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1150,7 +1634,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1220,13 +1704,6 @@
       ]
     },
     {
-      "title": "Baby Day",
-      "source": "first-dallas",
-      "reasons": [
-        "no community-event signal"
-      ]
-    },
-    {
       "title": "Pastor's Prayer Partners | Women",
       "source": "first-dallas",
       "reasons": [
@@ -1248,7 +1725,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1276,7 +1753,14 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Dementia Caregiver Support Group",
+      "source": "first-dallas",
+      "reasons": [
+        "no community-event signal"
+      ]
+    },
+    {
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1353,10 +1837,10 @@
       ]
     },
     {
-      "title": "Pastor's Prayer Partners | Women",
+      "title": "Baby Day",
       "source": "first-dallas",
       "reasons": [
-        "ordinary church programming"
+        "no community-event signal"
       ]
     },
     {
@@ -1367,7 +1851,14 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pastor's Prayer Partners | Women",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1395,7 +1886,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1472,7 +1963,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1500,7 +1991,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1591,7 +2082,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1612,7 +2103,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1689,7 +2180,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1717,7 +2208,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1794,7 +2285,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1822,7 +2313,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -1913,7 +2404,7 @@
       ]
     },
     {
-      "title": "Pickleball 2027",
+      "title": "Pickleball",
       "source": "first-dallas",
       "reasons": [
         "ordinary church programming"
@@ -2375,6 +2866,13 @@
       ]
     },
     {
+      "title": "Biblical Parenting Toolbox Summit",
+      "source": "first-dallas",
+      "reasons": [
+        "no community-event signal"
+      ]
+    },
+    {
       "title": "Life Recovery Group",
       "source": "first-dallas",
       "reasons": [
@@ -2478,28 +2976,292 @@
       "reasons": [
         "ordinary church programming"
       ]
+    },
+    {
+      "title": "Life Recovery Group",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "Pray Worship Pray – Wednesday Night Prayer",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "Pastor's Prayer Partners | Women",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "Pastor's Prayer Partners | Women",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "Dallas Mavericks vs. Phoenix Suns",
+      "source": "allevents-dallas-month",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "FIFTH THIRD GARAGE: Dallas Stars v Calgary Flames",
+      "source": "allevents-dallas-month",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Dallas Mavericks vs. Phoenix Suns",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Dallas Stars vs. New York Rangers",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "FIFTH THIRD GARAGE: Dallas Stars v Chicago Blackhawks",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "FIFTH THIRD GARAGE: Dallas Stars v Calgary Flames",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Dallas Mavericks vs. Miami Heat",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Dallas Stars vs. Calgary Flames",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Oklahoma Sooners at SMU Mustangs Mens Basketball at Moody Coliseum",
+      "source": "allevents-dallas-all",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Dallas Stars vs. New York Rangers",
+      "source": "allevents-dallas-month+1",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "FIFTH THIRD GARAGE: Dallas Stars v Chicago Blackhawks",
+      "source": "allevents-dallas-month+1",
+      "reasons": [
+        "regular-season game"
+      ]
+    },
+    {
+      "title": "Defense Entrepreneurs forum",
+      "source": "dallas-innovates",
+      "reasons": [
+        "DFW metro",
+        "major networking event"
+      ]
+    },
+    {
+      "title": "Southlake Innovation Cup",
+      "source": "dallas-innovates",
+      "reasons": [
+        "DFW metro",
+        "major networking event"
+      ]
+    },
+    {
+      "title": "Defense Entrepreneurs forum",
+      "source": "dallas-innovates",
+      "reasons": [
+        "DFW metro",
+        "major networking event"
+      ]
     }
   ],
   "cut_for_volume": [
     {
-      "title": "Downtown Plano Holiday Market",
-      "event_date": "2026-12-13"
-    },
-    {
-      "title": "Emerald City Band | Toys For Tots Toy Drive Concert",
-      "event_date": "2026-12-13"
-    },
-    {
-      "title": "Make & Take: Decorate a Gingerbread House (All Ages) - SOLD OUT",
-      "event_date": "2026-12-13"
-    },
-    {
-      "title": "Reindeer Run Club Holiday Bash at Legacy West",
-      "event_date": "2026-12-13"
+      "title": "James Gilbreath Exhibition - An Artist's Journey",
+      "event_date": "2026-12-15"
     },
     {
       "title": "The Market (Open Daily)",
-      "event_date": "2026-12-13"
+      "event_date": "2026-12-15"
     },
     {
       "title": "The Shed Saturday Farmers Market",
@@ -2507,35 +3269,35 @@
     },
     {
       "title": "Gingerbread Lane Workshops",
-      "event_date": "2026-12-13"
+      "event_date": "2026-12-17"
+    },
+    {
+      "title": "Southlake Innovation Cup",
+      "event_date": "2026-12-17"
+    },
+    {
+      "title": "Spoon Ring Workshops",
+      "event_date": "2026-12-15"
     },
     {
       "title": "Stations of the Nativity 2026",
-      "event_date": "2026-12-13"
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "The Secret of Creation in Art",
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Winter Holiday Toy Giveaway-FREE TOYS, SANTA PHOTOS & HOLIDAY FUN!",
+      "event_date": "2026-12-19"
     },
     {
       "title": "Dallas Symphony Orchestra Presets Brassy Holidays",
       "event_date": "2026-12-15"
     },
     {
-      "title": "Dallas Symphony Orchestra: Christmas Pops",
-      "event_date": "2026-12-14"
-    },
-    {
-      "title": "Dallas Symphony Orchestra: Holidays with the DSO",
-      "event_date": "2026-12-13"
-    },
-    {
       "title": "The Elf on the Shelf® Sea Star Search",
-      "event_date": "2026-12-13"
-    },
-    {
-      "title": "Dallas Marathon 2026 Live Half Race",
-      "event_date": "2026-12-13"
-    },
-    {
-      "title": "Frozen - The Musical",
-      "event_date": "2026-12-13"
+      "event_date": "2026-12-15"
     },
     {
       "title": "Frozen - The Musical",
@@ -2547,15 +3309,11 @@
     },
     {
       "title": "Holiday at Universal Kids Resort",
-      "event_date": "2026-12-13"
+      "event_date": "2026-12-15"
     },
     {
       "title": "KevOnStage",
       "event_date": "2026-12-19"
-    },
-    {
-      "title": "Matteo Bocelli",
-      "event_date": "2026-12-14"
     },
     {
       "title": "Mingle with Meaning (Business Holiday Social)",
@@ -2578,24 +3336,12 @@
       "event_date": "2026-12-15"
     },
     {
-      "title": "The Phantom of the Opera (Touring)",
-      "event_date": "2026-12-17"
-    },
-    {
-      "title": "Winter Nights With Matteo Bocelli",
-      "event_date": "2026-12-14"
+      "title": "Winter Village at The Adolphus",
+      "event_date": "2026-12-15"
     },
     {
       "title": "Wooten Brothers at Granada Theater Dallas",
       "event_date": "2026-12-19"
-    },
-    {
-      "title": "2027 Realtor Goal Setting Workshop",
-      "event_date": "2026-12-17"
-    },
-    {
-      "title": "Brews & Bites: The Ultimate Coffee & Chocolate Expo",
-      "event_date": "2026-12-13"
     },
     {
       "title": "Building Wealth Starts With Knowledge",
@@ -2606,8 +3352,16 @@
       "event_date": "2026-12-19"
     },
     {
+      "title": "Financial Education & Business Opportunity Workshop",
+      "event_date": "2026-12-15"
+    },
+    {
       "title": "Love Travel? Why Keep Planning Trips for Free? (Virtual Plano, TX )",
-      "event_date": "2026-12-14"
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Master Networks West Plano Chapter",
+      "event_date": "2026-12-15"
     },
     {
       "title": "Networking Coffee at Honeyberry's Pancakes - Plano Global Women’s Empire",
@@ -2622,11 +3376,19 @@
       "event_date": "2026-12-16"
     },
     {
-      "title": "PMP Certification In-Person Training in Dallas, TX",
-      "event_date": "2026-12-14"
+      "title": "Plano Legacy Master Networks Chapter Meeting",
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Priority Pass",
+      "event_date": "2026-12-15"
     },
     {
       "title": "Real Estate Lunch & Learn: Mastermind & Referral Opportunities",
+      "event_date": "2026-12-15"
+    },
+    {
+      "title": "Real Estate Mastermind Lunch and Learn",
       "event_date": "2026-12-15"
     },
     {
@@ -2634,12 +3396,12 @@
       "event_date": "2026-12-16"
     },
     {
-      "title": "Success in Business - SizeUp Plano",
-      "event_date": "2026-12-16"
+      "title": "Startup Grind Frisco • Founders Honors Night",
+      "event_date": "2026-12-17"
     },
     {
-      "title": "Holiday Watercolor Workshop! Make 3 Greeting Cards",
-      "event_date": "2026-12-13"
+      "title": "Success in Business - SizeUp Plano",
+      "event_date": "2026-12-16"
     },
     {
       "title": "The Phantom of the Opera at Music Hall at Fair Park",
@@ -2647,9 +3409,9 @@
     }
   ],
   "cancelled": [],
-  "published": 173,
+  "published": 199,
   "reconfirmed": 0,
-  "marked_completed": 20,
+  "marked_completed": 16,
   "stale": [
     {
       "id": "french-room-holiday-tea-2026",
@@ -2707,11 +3469,6 @@
       "last_verified_at": "2026-10-08T16:00:00Z"
     },
     {
-      "id": "dallas-marathon-2026",
-      "title": "BMW Dallas Marathon",
-      "last_verified_at": "2026-10-03T18:45:00Z"
-    },
-    {
       "id": "9c490147bc458326",
       "title": "ADULTS | Gingerbread Decorating Workshop x The Crescent Club",
       "last_verified_at": "2026-11-17T19:56:40.291Z"
@@ -2732,13 +3489,18 @@
       "last_verified_at": "2026-11-17T19:56:40.291Z"
     },
     {
+      "id": "c893724445e0d452",
+      "title": "DFW Camp Expo 2027- Pickler Universe – Carrollton",
+      "last_verified_at": "2026-11-17T19:56:40.291Z"
+    },
+    {
       "id": "dma-late-night-2027-01-15",
       "title": "Late Night at the Dallas Museum of Art",
       "last_verified_at": "2026-10-08T17:00:00Z"
     },
     {
-      "id": "c893724445e0d452",
-      "title": "DFW Camp Expo 2027- Pickler Universe – Carrollton",
+      "id": "f391b1d88528b9ce",
+      "title": "DFW Camp Expo 2027- Whirlyball Texas – Hurst",
       "last_verified_at": "2026-11-17T19:56:40.291Z"
     },
     {
@@ -2769,11 +3531,6 @@
     {
       "id": "dtc-christmas-carol-2026",
       "title": "A Christmas Carol",
-      "last_verified_at": "2026-10-03T18:45:00Z"
-    },
-    {
-      "id": "gift-of-christmas-2026",
-      "title": "The Gift of Christmas at Prestonwood",
       "last_verified_at": "2026-10-03T18:45:00Z"
     },
     {
@@ -2812,11 +3569,6 @@
       "last_verified_at": "2026-11-17T19:56:40.291Z"
     },
     {
-      "id": "f391b1d88528b9ce",
-      "title": "DFW Camp Expo 2027- Whirlyball Texas – Hurst",
-      "last_verified_at": "2026-11-17T19:56:40.291Z"
-    },
-    {
       "id": "786c06f4fb92906d",
       "title": "DFW Camp Expo 2027- Serene Event Center – Plano",
       "last_verified_at": "2026-11-17T19:56:40.291Z"
@@ -2846,31 +3598,26 @@
   "review_errors": [],
   "notes": [
     {
-      "source": "national-discovery",
-      "note": "failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzqVQfhKdSAJWCm7KBzG\"}"
-    },
-    {
       "source": "dallas-library",
       "note": "blocked by robots.txt"
     },
     {
       "source": "visit-plano",
-      "note": "tribe api: HTTP 404 fetching https://events.visitplano.com/wp-json/tribe/events/v1/events?start_date=2026-12-13&per_page=50&status=publish"
+      "note": "tribe api: HTTP 404 fetching https://events.visitplano.com/wp-json/tribe/events/v1/events?start_date=2026-12-15&per_page=50&status=publish"
     }
   ],
   "coverage_days": 30,
   "empty_days": [
     "2026-12-21",
-    "2026-12-29",
-    "2027-01-02",
     "2027-01-03",
     "2027-01-04",
     "2027-01-05",
     "2027-01-10",
-    "2027-01-11"
+    "2027-01-11",
+    "2027-01-13"
   ],
   "pruned": [],
-  "replaced": 14,
+  "replaced": 12,
   "collapsed_series": [
     {
       "title": "Holiday at the Arboretum",
@@ -2881,16 +3628,8 @@
       "occurrences": 10
     },
     {
-      "title": "Visits with Santa",
-      "occurrences": 6
-    },
-    {
       "title": "The Market (Open Daily)",
-      "occurrences": 6
-    },
-    {
-      "title": "Mistletoe Mall at Legacy West 2026",
-      "occurrences": 4
+      "occurrences": 5
     },
     {
       "title": "Christmas Village Market Chalets",
@@ -2898,6 +3637,14 @@
     },
     {
       "title": "Holidays with the DSO",
+      "occurrences": 4
+    },
+    {
+      "title": "Visits with Santa",
+      "occurrences": 7
+    },
+    {
+      "title": "The Shed Sunday Farmers Market",
       "occurrences": 4
     },
     {
