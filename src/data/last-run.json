@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-16T05:06:32.484Z",
-  "finished_at": "2026-12-16T05:07:07.622Z",
-  "duration_ms": 35138,
+  "started_at": "2026-12-16T20:22:21.892Z",
+  "finished_at": "2026-12-16T20:23:00.614Z",
+  "duration_ms": 38722,
   "dry_run": false,
   "sources_total": 119,
-  "sources_attempted": 83,
+  "sources_attempted": 98,
   "sources_ok": 19,
   "sources_unchanged": [
     "lebanese-fest",
@@ -21,31 +21,16 @@
     "heritage-village",
     "galleria",
     "gaylord-ice",
-    "university-park",
     "richardson-santa",
-    "attpac",
     "dallas-moms",
     "dallas-moms+1",
     "scout-guide-dallas",
     "do214",
-    "planomoms-winter",
     "eventbrite-dallas-month",
     "eventbrite-dallas-month+1",
     "small-business-expo",
     "eventbrite-networking",
     "cotton-bowl",
-    "ig-dallasites101",
-    "ig-dallasmoms",
-    "ig-dfwchild",
-    "ig-visitdallas",
-    "ig-klydewarrenpark",
-    "ig-dallasarboretum",
-    "ig-dallaszoo",
-    "ig-perotmuseum",
-    "ig-do214",
-    "ig-dallasobserver",
-    "ig-dmagazine",
-    "ig-culturemapdallas",
     "masters",
     "us-open",
     "la28",
@@ -55,188 +40,263 @@
   "sources_failed": [
     {
       "id": "first-umc-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjcuvXq4p4AAeKX89H\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aBMgx1i62mEX2Aj3d\"}",
       "consecutive_failures": 0
     },
     {
       "id": "prestonwood",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjdyvnaxwp6eo5FBNq\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aBPR6kbA4RqvaXy1i\"}",
       "consecutive_failures": 0
     },
     {
       "id": "klyde-warren",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjjCh9TyXU3TZCvP7y\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aGje4u4GVDNHr8vNc\"}",
       "consecutive_failures": 0
     },
     {
       "id": "klyde-warren-signature",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjjzpn7sWnpmX6vKpZ\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aHK7VeXLrqnZjkUUo\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallas-zoo-lights",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjxbMXkqp74e9kP7vB\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aXNTG3sx76vRZbCra\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallas-zoo",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk1VUfno73bWHM6W3V\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aZtWswspyp8ep6fMi\"}",
       "consecutive_failures": 0
     },
     {
       "id": "fort-worth-zoo",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk2XVK4Qs2WwT5ci3q\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62acY17NUDC4LGLTeWG\"}",
       "consecutive_failures": 0
     },
     {
       "id": "fair-park",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk7XNu6eSTLD6Sfkob\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ahGGCun5tXcmugYfa\"}",
       "consecutive_failures": 0
     },
     {
       "id": "perot",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk92vCapLpGdz142kj\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ak7fvhXTVJtwihdZA\"}",
       "consecutive_failures": 0
     },
     {
       "id": "northpark-trains",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkD6ja8ZtQEQV9xdfR\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62anNboovi47H6nx2YR\"}",
       "consecutive_failures": 0
     },
     {
       "id": "north-pole-express",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkE8FSR3gEVZ2RJ5H9\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62aqQuvtrdkNtqBdvAC\"}",
       "consecutive_failures": 0
     },
     {
       "id": "adolphus-tea",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkKrJAMQ8feVwi15po\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62auUj8icjJdgLh3byF\"}",
       "consecutive_failures": 0
     },
     {
       "id": "visit-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkQAF16XmLVkLDy5cp\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62b16KZRowo8BAr4bF1\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "university-park",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62b1ojVSgFCELPCoRFK\"}",
+      "consecutive_failures": 2
+    },
+    {
+      "id": "frisco-merry",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62b9NQMB7p3M5DF8ZDS\"}",
       "consecutive_failures": 0
     },
     {
       "id": "addison-events",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkUSDeZnk5DBGSSg4J\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "frisco-merry",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkX2VVM1VXMmFWPUiM\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "ymca-turkey-trot",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkaA1z6jwofEcLs7DE\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dct",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkcPhzHQFvUjsPAzJZ\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62b9cHhYUeUvEDSjUwE\"}",
       "consecutive_failures": 0
     },
     {
       "id": "old-lake-highlands",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkeum7JyRSi4JxsbNS\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bAStUZiUhHa6mMezJ\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dct",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bEmbG8NRebp2Z71Kv\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "ymca-turkey-trot",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bEqpBXUcavLRgAMfZ\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "attpac",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bHUa4UgYKb6r5rQcp\"}",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "kids-out-about",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bN8rKnVFWg4szT2C4\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dfwchild-calendar",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkgiQN75eE15aT87wY\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bNwjP3RbNaLHMgMAH\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dfwchild-trunk",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkhjRfB24TWj2vPqZV\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "kids-out-about",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkjhzbE5qn5kLndzVG\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bQM4i86drsRLUcBft\"}",
       "consecutive_failures": 0
     },
     {
       "id": "visit-dallas-dia",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkk3a8SqFppscRcNMA\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bRzHMbjdi91MrhsyJ\"}",
       "consecutive_failures": 0
     },
     {
       "id": "live-love-local",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkmLxYTHgHQhbz4tuj\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bS4zvk75ssWubogG2\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallasites101-blog",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkr4ykBxtzALvxYYBP\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bUGT4mgo9ujGtA7Cs\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallasites101-holiday",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkrazB6axBg1r9AhRx\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bV8YfYdcnH2BGRWBe\"}",
       "consecutive_failures": 0
     },
     {
       "id": "dallasites101-hanukkah",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkrz3gv9BVvPjFP5RX\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "visit-dallas-month",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkurRsLpUxdQHyKKfv\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bWf57wLm3AD24uFMZ\"}",
       "consecutive_failures": 0
     },
     {
       "id": "resident-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkwcMDkcJHaFvLd6mX\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bZYwbtEFfKnS9QgXu\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "visit-dallas-month",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62baguREWs6ph87yagd\"}",
       "consecutive_failures": 0
     },
     {
       "id": "culturemap-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkxcPGEpeeqGweEK5Z\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bciSkdLshCmir7CvH\"}",
       "consecutive_failures": 0
     },
     {
       "id": "visit-dallas-winter",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm1p7cH5UZFtCL9ptx\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62beV7LT57B16s4WwAo\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "dfwchild-nye",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm3CDHhuYgkm66Z9jm\"}",
-      "consecutive_failures": 0
+      "id": "planomoms-winter",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bgNDuR7BMERhp2Mtr\"}",
+      "consecutive_failures": 1
     },
     {
       "id": "dfwchild-annual",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm49G5M9bzRRCA6Mry\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "dallas-chamber",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm6pVjgTnUAb5e59Ck\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bi5An5ijryBiSUdrP\"}",
       "consecutive_failures": 0
     },
     {
       "id": "mommypoppins-fall",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm8fcMFe8gUiYEqjbM\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bkRYsUmS2zvfzxudk\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dallas-chamber",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bmMrNEYFqQk7ZqZCN\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dfwchild-nye",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bmubQVpACcG3DvV48\"}",
       "consecutive_failures": 0
     },
     {
       "id": "venture-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm99dum5w3TvGyW65f\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bqCY3UybjxHRJPqHA\"}",
       "consecutive_failures": 0
     },
     {
       "id": "cowboys-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmCpeUnXoLKgWHTuj7\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62brSCv6GuxDmdswdyw\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "stars-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmEtfzvqrtviB47JXg\"}",
+      "id": "mavs-schedule",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62buaTsHZGK4YDX8zuU\"}",
       "consecutive_failures": 0
+    },
+    {
+      "id": "ig-dallasites101",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dallasites101)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "stars-schedule",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62bw4m1h9SiEB1YBqdy\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "dallas-sports-commission",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62byWMp9QStCPidoxqr\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "ig-dfwchild",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dfwchild)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-dallasmoms",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dallasmoms)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-visitdallas",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(visitdallas)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-klydewarrenpark",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(klydewarrenpark)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-dallasarboretum",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dallasarboretum)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-dallaszoo",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dallaszoo)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-do214",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(do214)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-perotmuseum",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(perotmuseum)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
+    },
+    {
+      "id": "ig-dallasobserver",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dallasobserver)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
     },
     {
       "id": "reddit-dallas",
@@ -264,113 +324,113 @@
       "consecutive_failures": 0
     },
     {
-      "id": "dallas-sports-commission",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmKzzWyVLyCMVHHtAx\"}",
-      "consecutive_failures": 0
+      "id": "ig-dmagazine",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(dmagazine)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
     },
     {
-      "id": "mavs-schedule",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmLVFua6LKd732RVh7\"}",
-      "consecutive_failures": 0
+      "id": "ig-culturemapdallas",
+      "error": "HTTP 400 fetching https://graph.facebook.com/v21.0/IG_USER_ID?fields=business_discovery.username(culturemapdallas)%7Bmedia.limit(25)%7Bcaption%2Cpermalink%2Ctimestamp%7D%7D&access_token=REDACTED",
+      "consecutive_failures": 9
     },
     {
       "id": "allevents-dallas-networking",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmTMG5MqQwoadyJsYW\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cLtUr62uxjRPmVgx9\"}",
       "consecutive_failures": 0
     },
     {
       "id": "ai-collective-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmZkEtpzASdmUA1692\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cNoKjZsHbEmdfzbbx\"}",
       "consecutive_failures": 0
     },
     {
       "id": "pga-championship",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmdEabCELyqbjkDsZc\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cTP9Kz2HsebacTK2i\"}",
       "consecutive_failures": 0
     },
     {
       "id": "bush-center-events",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmdic3zsLHNseRtG7c\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cUWsDLHi644j18M79\"}",
       "consecutive_failures": 0
     },
     {
       "id": "global-ai-dallas",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmeu3CWW8Zm9FjxZ1r\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "banana-ball",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmjsgv4B9ESQg7rcsh\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "the-open",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmkFWXdsfE9MTbHrib\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cYC89WiccUYvvkxLg\"}",
       "consecutive_failures": 0
     },
     {
       "id": "wimbledon",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmkHz9vDz6FYGyWRQn\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62caHdKKaV22dE2PFCX\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "the-open",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cbbkiF3yyik6rTBTg\"}",
       "consecutive_failures": 0
     },
     {
       "id": "ryder-cup",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmoWDjNtFUkRXjWWpq\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cdCztQhrYuCWaawkA\"}",
       "consecutive_failures": 0
     },
     {
-      "id": "nps-wh-garden-tours",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpaTd3aQE9dvtsPqX\"}",
+      "id": "banana-ball",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cdPfMsmeTboR38LX3\"}",
       "consecutive_failures": 0
     },
     {
       "id": "nps-whho-calendar",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpcgen4RYkDz8y6k4\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cewBP3Uh2svnXyFkK\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "nps-wh-garden-tours",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ceyuQWsW8XN1Vt3gV\"}",
       "consecutive_failures": 0
     },
     {
       "id": "nps-national-christmas-tree",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpffGxqENP8Np6TBp\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cf4d4vp4kUenJPHke\"}",
       "consecutive_failures": 0
     },
     {
       "id": "whitehouse-visit",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmtGTqUWcjppqq68hD\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "biltmore-candlelight",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvApMYTUbdR9gnZQY\"}",
-      "consecutive_failures": 0
-    },
-    {
-      "id": "ksc-launch-viewing",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvF2BrAckTpTNhynd\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ciJqQG5vPxcC426ER\"}",
       "consecutive_failures": 0
     },
     {
       "id": "aoc-capitol-tree",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvbcZ3ebtPwDoBiLD\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cjeSQVQ2ud7KjtYgB\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "ksc-launch-viewing",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ck4jwbrMuHnZ5XqJu\"}",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "biltmore-candlelight",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62ck8xUqXotmcf2JW4y\"}",
       "consecutive_failures": 0
     },
     {
       "id": "pga-2027-frisco",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmwYRAMy5UjhetYyQL\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cmfk6qT99BTiui9xa\"}",
       "consecutive_failures": 0
     },
     {
       "id": "kentucky-derby",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmy4CPNzZCJ4Wecv9z\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62co272drkkDtRHyjdU\"}",
       "consecutive_failures": 0
     },
     {
       "id": "nfl-draft",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pn1iCCuxVwFB2NDsB9\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cq9awdW6Ug8dsps8e\"}",
       "consecutive_failures": 0
     },
     {
       "id": "rose-bowl",
-      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pn5TAx2qMyJtdxrmVS\"}",
+      "error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci62cu5UoaRJ5YeJwYHNn\"}",
       "consecutive_failures": 0
     }
   ],
@@ -436,13 +496,6 @@
     },
     {
       "title": "Leonard Ouzts",
-      "source": "visit-plano",
-      "errors": [
-        "age_min: Too big: expected number to be <=18"
-      ]
-    },
-    {
-      "title": "Paint Your Home 2026",
       "source": "visit-plano",
       "errors": [
         "age_min: Too big: expected number to be <=18"
@@ -1319,13 +1372,6 @@
       ]
     },
     {
-      "title": "Wednesday Night Bible Study",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
-      ]
-    },
-    {
       "title": "Deaf Ministry Bible Study",
       "source": "first-dallas",
       "reasons": [
@@ -1358,13 +1404,6 @@
       "source": "first-dallas",
       "reasons": [
         "no community-event signal"
-      ]
-    },
-    {
-      "title": "Wednesday Night Bible Study",
-      "source": "first-dallas",
-      "reasons": [
-        "ordinary church programming"
       ]
     },
     {
@@ -2943,7 +2982,42 @@
       ]
     },
     {
+      "title": "Life Recovery Group",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
+      "title": "Pray Worship Pray – Wednesday Night Prayer",
+      "source": "first-dallas",
+      "reasons": [
+        "ordinary church programming"
+      ]
+    },
+    {
       "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours",
+      "source": "farmers-market",
+      "reasons": [
+        "out of scope"
+      ]
+    },
+    {
+      "title": "The Market Happy Hours – The 2nd Tap",
       "source": "farmers-market",
       "reasons": [
         "out of scope"
@@ -2999,13 +3073,6 @@
       ]
     },
     {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
       "title": "The Market Happy Hours – The 2nd Tap",
       "source": "farmers-market",
       "reasons": [
@@ -3034,56 +3101,7 @@
       ]
     },
     {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
       "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours – The 2nd Tap",
-      "source": "farmers-market",
-      "reasons": [
-        "out of scope"
-      ]
-    },
-    {
-      "title": "The Market Happy Hours",
       "source": "farmers-market",
       "reasons": [
         "out of scope"
@@ -3174,13 +3192,6 @@
       ]
     },
     {
-      "title": "Dallas Stars vs. Calgary Flames",
-      "source": "allevents-dallas-all",
-      "reasons": [
-        "regular-season game"
-      ]
-    },
-    {
       "title": "Dallas Stars vs. New York Rangers",
       "source": "allevents-dallas-month+1",
       "reasons": [
@@ -3221,12 +3232,16 @@
   ],
   "cut_for_volume": [
     {
+      "title": "Eddie V's Live Music in the Lounge | December",
+      "event_date": "2026-12-16"
+    },
+    {
       "title": "James Gilbreath Exhibition - An Artist's Journey",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "The Market (Open Daily)",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "The Shed Saturday Farmers Market",
@@ -3242,19 +3257,15 @@
     },
     {
       "title": "Spoon Ring Workshops",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "Stations of the Nativity 2026",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "The Secret of Creation in Art",
-      "event_date": "2026-12-15"
-    },
-    {
-      "title": "A Christmas Carol",
-      "event_date": "2026-12-17"
+      "event_date": "2026-12-16"
     },
     {
       "title": "DALLAS IINTERNATIONAL VENDOR FEST 2026",
@@ -3262,7 +3273,7 @@
     },
     {
       "title": "The Elf on the Shelf® Sea Star Search",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "Dallas Symphony Orchestra",
@@ -3278,11 +3289,15 @@
     },
     {
       "title": "Holiday at Universal Kids Resort",
-      "event_date": "2026-12-15"
+      "event_date": "2026-12-16"
     },
     {
       "title": "KevOnStage",
       "event_date": "2026-12-19"
+    },
+    {
+      "title": "Matt Rife",
+      "event_date": "2026-12-18"
     },
     {
       "title": "Mingle with Meaning (Business Holiday Social)",
@@ -3297,55 +3312,27 @@
       "event_date": "2026-12-18"
     },
     {
+      "title": "Southwest Venture Forum: NVCA State of Venture Capital",
+      "event_date": "2026-12-16"
+    },
+    {
       "title": "Steve-O",
       "event_date": "2026-12-18"
     },
     {
-      "title": "The Phantom Of The Opera",
-      "event_date": "2026-12-16"
-    },
-    {
-      "title": "The Phantom of the Opera at Music Hall at Fair Park",
-      "event_date": "2026-12-16"
+      "title": "Valentino Khan",
+      "event_date": "2026-12-18"
     },
     {
       "title": "Wooten Brothers at Granada Theater Dallas",
       "event_date": "2026-12-19"
     },
     {
-      "title": "BNi Core Referrals FREE Meeting",
-      "event_date": "2026-12-17"
-    },
-    {
-      "title": "COFFEE & CONNECTIONS: Business Networking Series",
-      "event_date": "2026-12-17"
-    },
-    {
-      "title": "Dallas, TX : Create Income Around Your Lifestyle (In Person)",
-      "event_date": "2026-12-16"
-    },
-    {
-      "title": "Financial Education & Business Opportunity Workshop",
-      "event_date": "2026-12-16"
-    },
-    {
-      "title": "Financial Literacy & Business Opportunity Workshop",
-      "event_date": "2026-12-17"
-    },
-    {
-      "title": "Love Travel? Why Keep Planning Trips for Free? (Virtual Plano, TX )",
-      "event_date": "2026-12-16"
-    },
-    {
-      "title": "Networking Coffee at Honeyberry's Pancakes - Plano Global Women’s Empire",
+      "title": "Financial Workshop and Business Meeting",
       "event_date": "2026-12-17"
     },
     {
       "title": "Nubia Connect Mixer: Money Talk",
-      "event_date": "2026-12-16"
-    },
-    {
-      "title": "Priority Pass",
       "event_date": "2026-12-16"
     },
     {
@@ -3361,14 +3348,18 @@
       "event_date": "2026-12-16"
     },
     {
-      "title": "The Legacy Social: The Founders Edition",
+      "title": "Flosstradamus b2b 4B - Ages 18+",
+      "event_date": "2026-12-18"
+    },
+    {
+      "title": "The Phantom of the Opera at Music Hall at Fair Park",
       "event_date": "2026-12-16"
     }
   ],
   "cancelled": [],
-  "published": 205,
+  "published": 208,
   "reconfirmed": 0,
-  "marked_completed": 0,
+  "marked_completed": 8,
   "stale": [
     {
       "id": "french-room-holiday-tea-2026",
@@ -3426,14 +3417,44 @@
       "last_verified_at": "2026-10-08T16:00:00Z"
     },
     {
-      "id": "9c490147bc458326",
-      "title": "ADULTS | Gingerbread Decorating Workshop x The Crescent Club",
-      "last_verified_at": "2026-11-17T19:56:40.291Z"
+      "id": "95b8eb447ea5a317",
+      "title": "16th Annual New Year's Eve 2026 Champagne Life: ROYALTY MASQUERADE",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "cee191dfd202017e",
+      "title": "Dallas Healthcare, Pharma & Business Networking Event",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
     },
     {
       "id": "dso-holidays-2026-12-17",
       "title": "Holidays with the DSO",
       "last_verified_at": "2026-10-03T18:45:00Z"
+    },
+    {
+      "id": "1b4c42f6143e0796",
+      "title": "Technology Leaders of DFW Holiday Social 2026",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "eda5e5338c9eacec",
+      "title": "Chromeo (DJ set) at It'll Do Club",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "55fe3fc566d47e16",
+      "title": "Dallas Fragrance Experience — Luxury Scent Market Showcase",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "6dc1b1cdb44ca688",
+      "title": "NSN DFW Holiday Soirée",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "71ab05c7697018f9",
+      "title": "Dallas Law, Real Estate & Construction Networking Event",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
     },
     {
       "id": "09b96135d709ca0e",
@@ -3451,14 +3472,29 @@
       "last_verified_at": "2026-11-17T19:56:40.291Z"
     },
     {
-      "id": "dma-late-night-2027-01-15",
-      "title": "Late Night at the Dallas Museum of Art",
-      "last_verified_at": "2026-10-08T17:00:00Z"
+      "id": "61435d6831e95d37",
+      "title": "Jack Marlow at It'll Do Club",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
+      "id": "e15d135e6da9bb49",
+      "title": "Lincoln Jesser at It'll Do Club",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
     },
     {
       "id": "f391b1d88528b9ce",
       "title": "DFW Camp Expo 2027- Whirlyball Texas – Hurst",
       "last_verified_at": "2026-11-17T19:56:40.291Z"
+    },
+    {
+      "id": "dma-late-night-2027-01-15",
+      "title": "Late Night at the Dallas Museum of Art",
+      "last_verified_at": "2026-10-08T17:00:00Z"
+    },
+    {
+      "id": "0f2c24872ff7c4ec",
+      "title": "Dallas Real Estate & Construction Pitch & Networking Event",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
     },
     {
       "id": "dallas-zoo-lights-2026",
@@ -3521,6 +3557,11 @@
       "last_verified_at": "2026-10-03T18:45:00Z"
     },
     {
+      "id": "55aa3176263ab23e",
+      "title": "Dallas Women In Business Networking",
+      "last_verified_at": "2026-12-01T00:11:14.494Z"
+    },
+    {
       "id": "20a94a5018fd96b7",
       "title": "Richardson ISD Council of PTAs Used Book Fair",
       "last_verified_at": "2026-11-17T19:56:40.291Z"
@@ -3560,7 +3601,7 @@
     },
     {
       "source": "visit-plano",
-      "note": "tribe api: HTTP 404 fetching https://events.visitplano.com/wp-json/tribe/events/v1/events?start_date=2026-12-15&per_page=50&status=publish"
+      "note": "tribe api: HTTP 404 fetching https://events.visitplano.com/wp-json/tribe/events/v1/events?start_date=2026-12-16&per_page=50&status=publish"
     }
   ],
   "coverage_days": 30,
@@ -3574,23 +3615,27 @@
     "2027-01-13"
   ],
   "pruned": [],
-  "replaced": 12,
+  "replaced": 2,
   "collapsed_series": [
     {
       "title": "Holiday at the Arboretum",
-      "occurrences": 9
+      "occurrences": 10
     },
     {
       "title": "Holiday at the DeGolyer House",
-      "occurrences": 9
+      "occurrences": 10
+    },
+    {
+      "title": "The Market (Open Daily)",
+      "occurrences": 4
+    },
+    {
+      "title": "Suburban Sleigh Club at Suburban Yacht Club",
+      "occurrences": 4
     },
     {
       "title": "Christmas Village Market Chalets",
       "occurrences": 9
-    },
-    {
-      "title": "The Market (Open Daily)",
-      "occurrences": 5
     },
     {
       "title": "Holidays with the DSO",
@@ -3598,7 +3643,7 @@
     },
     {
       "title": "Visits with Santa",
-      "occurrences": 6
+      "occurrences": 7
     },
     {
       "title": "All Levels Yoga Flow",
