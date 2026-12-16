@@ -5,10 +5,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "2cc9ae12ea6583b15370fa520c5ffa0f87c5fca3",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqZzQM8M84jjX7LgRe\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkUSDeZnk5DBGSSg4J\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -19,10 +19,10 @@
       "etag": "\"2c8718841c8a546f66eb9e7de3967d8c\"",
       "last_modified": "Mon, 05 Oct 2026 03:10:13 GMT",
       "content_hash": "3086718ba8b80703862e0f132f750286ed6e4449",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqT4Buj3qNSZcSisgz\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkKrJAMQ8feVwi15po\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -33,10 +33,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrpBCynis6nquxc1qM\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmZkEtpzASdmUA1692\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -44,9 +44,9 @@
       "id": "allevents-dallas-all",
       "etag": null,
       "last_modified": null,
-      "content_hash": "587a14c7f31b8e8bdc143aea0871fd218476cb95",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "4e512b8a603dd25c7c0b62091271b5fe2f5429d2",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -58,9 +58,9 @@
       "id": "allevents-dallas-business",
       "etag": null,
       "last_modified": null,
-      "content_hash": "29d5539c38adaefe53b83ac12804ae93ee66ef52",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "ad2c53aaa64e3754ce8dd3e08781319ea3ac088b",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -72,9 +72,9 @@
       "id": "allevents-dallas-month",
       "etag": null,
       "last_modified": null,
-      "content_hash": "7e80ad0b90d593a7cda5b593660cec5ea741ee2a",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "ad78551218677649ea8186e7032f2f89cdf9a214",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -86,9 +86,9 @@
       "id": "allevents-dallas-month+1",
       "etag": null,
       "last_modified": null,
-      "content_hash": "6a6862f2ca50e46f74f45b52e3049abd524d5bd5",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "cdbbde7e8fbd635f1a4fed62f462e6e91d7d9f9c",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -101,10 +101,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrmLoaBFZ2mhLDx7Ve\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmTMG5MqQwoadyJsYW\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -112,9 +112,9 @@
       "id": "allevents-plano-business",
       "etag": null,
       "last_modified": null,
-      "content_hash": "3e7f30c634f513acc9658140b403038376dd799c",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "cd7f4277666aa6949171bf6698b85cfb0d3e2675",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -127,10 +127,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsR4gPM6RcsA4CDwma\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvbcZ3ebtPwDoBiLD\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -138,9 +138,9 @@
       "id": "arboretum",
       "etag": null,
       "last_modified": null,
-      "content_hash": "12b63779021a127784fbe472379280cdc5efb606",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "9ee9c984d1ef2bb24a31c97a2e76caff167abc96",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -152,9 +152,9 @@
       "id": "arboretum-autumn",
       "etag": null,
       "last_modified": null,
-      "content_hash": "0c57d906536344189a102da61bc51beba9507aed",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "3311deb12e6c8d024b5943a11bfa18d41000dedb",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -166,9 +166,9 @@
       "id": "arboretum-holiday",
       "etag": null,
       "last_modified": null,
-      "content_hash": "9bbe541c638d37d094ea890d158b0cf9b70ce533",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "f5423432475f975aedf3d3025971228b0829d157",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -195,10 +195,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "ec327338862d1ee21b30d346e01282d392c5ee0e",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-14T11:55:05.734Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsDmXmgvXtDMFECpyL\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmjsgv4B9ESQg7rcsh\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -209,10 +209,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsaVDX4ZjcWvigKTyb\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvApMYTUbdR9gnZQY\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -221,26 +221,26 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrrxPfvJ9mEhW1P85i\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmdic3zsLHNseRtG7c\"}",
       "last_feeders": [],
       "last_event_count": null
     },
     {
       "id": "cathdal",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 08:48:09 GMT",
+      "last_modified": "Wed, 16 Dec 2026 05:06:36 GMT",
       "content_hash": "8a28ad628b5e69d148857493427cd5e6f9c9ba72",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
         "ical"
       ],
-      "last_event_count": 10
+      "last_event_count": 9
     },
     {
       "id": "cotton-bowl",
@@ -259,10 +259,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "502e8b173f9904da0185baa8349b69f2e77178f5",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrUEQp1nzFixpNC6NH\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmCpeUnXoLKgWHTuj7\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -273,10 +273,10 @@
       "etag": "W/\"657d4347e302a9cdba3c22f69d720f90\"",
       "last_modified": null,
       "content_hash": "7dc78104383bf711c2cd5ab5628ed734e3fc6915",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-08T11:38:40.342Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr9T4JiyMYaUec3MeH\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkxcPGEpeeqGweEK5Z\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -287,10 +287,10 @@
       "etag": null,
       "last_modified": "Mon, 05 Oct 2026 11:40:33 GMT",
       "content_hash": "501ab71a71e9e950f03120ab99d2fcd05422263d",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrKy4sft8dpgPZDfUD\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm6pVjgTnUAb5e59Ck\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -299,10 +299,10 @@
     {
       "id": "dallas-innovates",
       "etag": null,
-      "last_modified": "Mon, 14 Dec 2026 11:26:19 GMT",
+      "last_modified": "Tue, 15 Dec 2026 12:45:40 GMT",
       "content_hash": "f4e0091a4feb664abc61a2cf3c31691b5ca62e2c",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -316,8 +316,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [],
@@ -354,10 +354,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "77002929991fe4712e918eb9dad9fbdf47ca3338",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DranZFeKR4cXcLWVE3\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmKzzWyVLyCMVHHtAx\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -368,10 +368,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "41802d353d136cfcfeeb4d208eb884d836290ddd",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpvrFLnyRMy7zewRVu\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk1VUfno73bWHM6W3V\"}",
       "last_feeders": [
         "html_ai",
         "jsonld"
@@ -383,10 +383,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "6ef7a11bd2a7485693ead3215847476cb1f8e521",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-12T11:42:39.902Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dpu7pUBohz4nhA2A6p\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjxbMXkqp74e9kP7vB\"}",
       "last_feeders": [
         "html_ai",
         "jsonld"
@@ -398,10 +398,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "f18432b44719707ebf823e2dd9ab47b9e4179e63",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-06T11:36:47.204Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqzT58SjEF17h5kKTJ\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkr4ykBxtzALvxYYBP\"}",
       "last_feeders": [
         "html_ai",
         "jsonld"
@@ -413,8 +413,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "d3614939894f05d66989e7ef3ffee52e9ff1c024",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -427,10 +427,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "3a513d097c85dd84402a3113c06ce9cbabb40b98",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-27T11:56:08.488Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr1nwDuvHchm2JEfPu\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkrz3gv9BVvPjFP5RX\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -441,10 +441,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "c163db2186ae91c7a225c56fa47c54135911aa37",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-27T11:56:08.488Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqzfiQkKrkP9hziwJM\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkrazB6axBg1r9AhRx\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -455,10 +455,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "8b2b263f336377072188a44d8d528a3dbad3d575",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-18T11:45:56.098Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqmG4mgRSJzRoWuEnN\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkcPhzHQFvUjsPAzJZ\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -469,10 +469,10 @@
       "etag": null,
       "last_modified": "Mon, 05 Oct 2026 08:41:48 GMT",
       "content_hash": "5d5d91b5f83d68dfff7706e8fd06cb7d23f272de",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrG6eu1v9Rym2BxiK4\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm49G5M9bzRRCA6Mry\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -483,10 +483,10 @@
       "etag": null,
       "last_modified": "Mon, 05 Oct 2026 05:26:47 GMT",
       "content_hash": "fa994dca90d713c51450ab9a24afa757fd33b8cf",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-06T11:36:47.204Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqqvMrGB5763o8nqQB\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkgiQN75eE15aT87wY\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -497,10 +497,10 @@
       "etag": null,
       "last_modified": "Sun, 04 Oct 2026 16:59:08 GMT",
       "content_hash": "604eef36646006071952c0a4c46aefff5d6aa990",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrLqARnNnj4YhjvFvc\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm3CDHhuYgkm66Z9jm\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -511,10 +511,10 @@
       "etag": null,
       "last_modified": "Sun, 04 Oct 2026 06:00:46 GMT",
       "content_hash": "c62386455eec6f586f5ce023942025b64f8aadd8",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dqu2PmcL1DtFhFZgEG\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkhjRfB24TWj2vPqZV\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -535,10 +535,10 @@
     {
       "id": "dso-family",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 08:48:23 GMT",
+      "last_modified": "Wed, 16 Dec 2026 05:04:05 GMT",
       "content_hash": "07f2a33327e5e0aba5a066bd8d9e798dc47c74f8",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -593,10 +593,10 @@
       "etag": null,
       "last_modified": "Mon, 05 Oct 2026 02:46:51 GMT",
       "content_hash": "8abc2d49fc297b51b609e5f3c667f7e44de75336",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqAotP3y5WCBGFL1bP\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk7XNu6eSTLD6Sfkob\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -605,10 +605,10 @@
     {
       "id": "farmers-market",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 08:48:13 GMT",
-      "content_hash": "d043c856d52c4c3da89c2c70ae625f34a70d6917",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_modified": "Wed, 16 Dec 2026 05:06:41 GMT",
+      "content_hash": "a66e8b5a26fa348bd8dda827375c392931d01445",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -622,8 +622,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "b42849112268cd6b1950b76201c85ef970a35203",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -636,10 +636,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "8960ed060f5620f98fbc001640270c9899a0aa25",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-07T11:38:00.180Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpWEuRBCNQ7MSUkmyT\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjcuvXq4p4AAeKX89H\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -650,10 +650,10 @@
       "etag": "W/\"6ac5d275-2204e\"",
       "last_modified": "Wed, 07 Oct 2026 05:02:45 GMT",
       "content_hash": "08c6116fc338835b29f9f720ff6f066e2c3a2572",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-07T11:38:00.180Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dpz3V9D42QNPcGKXpi\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk2XVK4Qs2WwT5ci3q\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -664,10 +664,10 @@
       "etag": null,
       "last_modified": "Fri, 16 Oct 2026 11:54:06 GMT",
       "content_hash": "4131ef0fc31bf08dad981b0d54ecc3906909de75",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-16T11:53:50.073Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqeBvLYWgtvt58t7iu\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkX2VVM1VXMmFWPUiM\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -704,10 +704,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrttjNPLYCWqe17aRH\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmeu3CWW8Zm9FjxZ1r\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -898,10 +898,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsapZU8qbUxDgFNjVJ\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmy4CPNzZCJ4Wecv9z\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -910,10 +910,10 @@
       "etag": "\"1791169651-1\"",
       "last_modified": "Mon, 05 Oct 2026 03:07:31 GMT",
       "content_hash": "e38ea2973999bbbb7066e21fa2530aecb6d3e478",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqtLi2NViFpYeR9d5J\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkjhzbE5qn5kLndzVG\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -924,10 +924,10 @@
       "etag": "W/\"c5a695814ab6c251d31aec45c5122f9b\"",
       "last_modified": null,
       "content_hash": "1f19aeb0e3ae01279aed203eb2e7e7ba8964fe58",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpgrsYj68FqNayGBbJ\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjjCh9TyXU3TZCvP7y\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -938,10 +938,10 @@
       "etag": "W/\"5ca88c7274b56cedc4409e9f363a0877\"",
       "last_modified": null,
       "content_hash": "64c588c5d84670b50843a72dba8d6ffa977efaa9",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-13T11:41:08.259Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DphNd81yRspSPpd7Av\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjjzpn7sWnpmX6vKpZ\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -952,10 +952,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsVx7g1s6qcr3FgR1A\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmvF2BrAckTpTNhynd\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -978,8 +978,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "84d9b121afe67b58be03ba487d251185992ab3e4",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -992,10 +992,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "349db5954af73477a2a9bff6952a4b0d5fea3117",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:12:36.072Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqxawoYKzKYNXneEVw\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkmLxYTHgHQhbz4tuj\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1018,10 +1018,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "5faf91f8f4996a79e1025d796484ffec495fa3a5",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Drb4RqoHxtoounfP18\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmLVFua6LKd732RVh7\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1032,10 +1032,10 @@
       "etag": "W/\"1795283316\"",
       "last_modified": "Sat, 21 Nov 2026 17:48:36 GMT",
       "content_hash": "1c7b5a8408ff68c18b79da31d255246109b86dca",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-11-21T18:06:16.738Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrNdK22gzu47Dd8Xsn\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm8fcMFe8gUiYEqjbM\"}",
       "last_feeders": [
         "jsonld"
       ],
@@ -1058,10 +1058,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsghmniCn3dWHgdchj\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pn1iCCuxVwFB2NDsB9\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1070,10 +1070,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "5987eb72f36a4ef95fa9ea965fbf02c53e91ef2f",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-11-11T18:46:13.162Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqM2JNohQ7yeXRnqCA\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkE8FSR3gEVZ2RJ5H9\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1084,10 +1084,10 @@
       "etag": null,
       "last_modified": "Tue, 13 Oct 2026 01:30:09 GMT",
       "content_hash": "26e7aa1c26a531c6ecd2bcbc438297494f9fc7f0",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-13T11:41:08.259Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqFkYVZFg3wEgUPi9k\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkD6ja8ZtQEQV9xdfR\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1098,10 +1098,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsLGCyyUAv1vBrmAy2\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpffGxqENP8Np6TBp\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1110,10 +1110,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsGBPuSXfnWhC9KLj3\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpaTd3aQE9dvtsPqX\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1122,10 +1122,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsG4TJ1HeMgeecwrQw\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmpcgen4RYkDz8y6k4\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1134,10 +1134,10 @@
       "etag": "W/\"e3b144a86b61638458fef9205ab40256\"",
       "last_modified": null,
       "content_hash": "b7ccaabad7782467f1b09ed45031b5650ab0a73f",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqfqszNiFJkL51Vn9t\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkeum7JyRSi4JxsbNS\"}",
       "last_feeders": [
         "html_ai",
         "jsonld"
@@ -1149,10 +1149,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "2e4cbebefa0ee0333322c85a7697150fc67a56f9",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-11T11:36:24.101Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dq5yAmi6BBv1YcAqyo\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pk92vCapLpGdz142kj\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1163,10 +1163,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsbWyyHExXMhJ6CL9m\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmwYRAMy5UjhetYyQL\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1175,10 +1175,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "080710c0f0006dd42dc62390d3466c9bc8de9473",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-11-04T18:43:39.453Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrxEtryVWXaTnsrRYh\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmdEabCELyqbjkDsZc\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1189,8 +1189,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "32a566707d50f27f57e9ca8ac96ba82922cd0a1b",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -1217,8 +1217,8 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "c1670a48a6c09c85d1026bbde0426e9aeb837f62",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -1231,10 +1231,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "de1538f0ad5375d8450c4098b00dfea3466ead52",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T11:40:12.243Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DpbarvJq1U764UWTQw\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pjdyvnaxwp6eo5FBNq\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1257,7 +1257,7 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T02:49:53.463Z",
       "consecutive_failures": 0,
       "last_error": "Reddit token HTTP 401",
@@ -1269,7 +1269,7 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T02:49:53.463Z",
       "consecutive_failures": 0,
       "last_error": "Reddit token HTTP 401",
@@ -1281,7 +1281,7 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T02:49:53.463Z",
       "consecutive_failures": 0,
       "last_error": "Reddit token HTTP 401",
@@ -1293,7 +1293,7 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T02:49:53.463Z",
       "consecutive_failures": 0,
       "last_error": "Reddit token HTTP 401",
@@ -1305,7 +1305,7 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T02:49:53.463Z",
       "consecutive_failures": 0,
       "last_error": "Reddit token HTTP 401",
@@ -1317,10 +1317,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "13f75855138b20a0e465193897a20e50714afbce",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-06T11:36:47.204Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr5NEYVN53KwkWJpzu\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkwcMDkcJHaFvLd6mX\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1355,10 +1355,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DskXiazHnDGrwJqZt6\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pn5TAx2qMyJtdxrmVS\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1367,10 +1367,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "2db48f6104e9f153ca89caa40a6c8bb53a917866",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsBMvxzERVkMKbFLWs\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmoWDjNtFUkRXjWWpq\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1405,10 +1405,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "787b9c3c59ec179c41d910a6aa0e51e4b12a4786",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrWKfjG8EhZLvD4M6u\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmEtfzvqrtviB47JXg\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1419,10 +1419,10 @@
       "etag": null,
       "last_modified": "Fri, 02 Oct 2026 07:26:33 GMT",
       "content_hash": "742a747abcbc10b0a75aa3fc95c4b67dc7de1163",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Ds2MC7CYYk2oXHwWhd\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmkFWXdsfE9MTbHrib\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1459,10 +1459,10 @@
       "etag": "W/\"92dc2aef5bc7cd7194ed76d84dd350bf\"",
       "last_modified": null,
       "content_hash": "71aff515ff17d93c13f44ea6459aecac63d47d62",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-11-23T22:46:03.759Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrQtUzGjLjPAMMjPFa\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm99dum5w3TvGyW65f\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1473,10 +1473,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "54fbd8bb2477d96ad65d4a52c07f764eeff1aa24",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqW42Bt1RT1bhj6zg5\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkQAF16XmLVkLDy5cp\"}",
       "last_feeders": [
         "html_ai",
         "jsonld"
@@ -1488,10 +1488,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "c8f511ea012aa60e8c5c364587d5b5c6ff2a3e01",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-11-07T16:55:43.654Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DqxD8RbLmxhzqcp1Fa\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkk3a8SqFppscRcNMA\"}",
       "last_feeders": [
         "jsonld"
       ],
@@ -1502,10 +1502,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "eaf0da7f5537a7d0baa25cc7ea2ccdf0b5572cec",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dr4jnGnT8Ax4u4RUN7\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkurRsLpUxdQHyKKfv\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1516,10 +1516,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "b3daabd6dd10653e419935f735821ffa974ff74b",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-05T03:09:57.058Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DrB3YT16pJ6FJD8Upn\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pm1p7cH5UZFtCL9ptx\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1527,11 +1527,11 @@
     },
     {
       "id": "visit-plano",
-      "etag": "W/\"3577f56e6d8b9c6492a8771ac88076b4-gzip\"",
+      "etag": "W/\"a46db55e62c3df9c7ed2e7b6344b2e4a-gzip\"",
       "last_modified": null,
-      "content_hash": "5c77dd221e2423d65b0a3cdcf5c8d7a74f6a91be",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
-      "last_success_at": "2026-12-15T08:48:04.578Z",
+      "content_hash": "16b7d0fe9754062b1cd56c154a69f3922b7e8b1c",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
+      "last_success_at": "2026-12-16T05:06:32.484Z",
       "consecutive_failures": 0,
       "last_error": null,
       "last_feeders": [
@@ -1544,10 +1544,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": null,
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": null,
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3DsLu9qA2k9XQvW5bK9\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmtGTqUWcjppqq68hD\"}",
       "last_feeders": [],
       "last_event_count": null
     },
@@ -1556,10 +1556,10 @@
       "etag": null,
       "last_modified": null,
       "content_hash": "615c87052af5e1020516fe6f06aefdf3e79cbe1c",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-06T11:36:47.204Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Ds8ZkCh1FZmGshH1fV\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pmkHz9vDz6FYGyWRQn\"}",
       "last_feeders": [
         "html_ai"
       ],
@@ -1570,10 +1570,10 @@
       "etag": "\"1791226538-gzip\"",
       "last_modified": "Mon, 05 Oct 2026 18:55:38 GMT",
       "content_hash": "3d474bc46c5bad2bf60c094b9b09cc7621977990",
-      "last_run_at": "2026-12-15T08:48:04.578Z",
+      "last_run_at": "2026-12-16T05:06:32.484Z",
       "last_success_at": "2026-10-06T11:36:47.204Z",
       "consecutive_failures": 0,
-      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3Dqj3sFLgbfg8T36rdG\"}",
+      "last_error": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4pkaA1z6jwofEcLs7DE\"}",
       "last_feeders": [
         "html_ai"
       ],
